@@ -174,20 +174,6 @@ Google Cloud
 Cloud Run
 Firebase Hosting
 
-📂 Project Structure
-JanVoice-AI/
-
-│── frontend/
-│── backend/
-│── database/
-│── docs/
-│── presentation/
-│── screenshots/
-│── assets/
-│── README.md
-│── LICENSE
-🚀 Installation
-
 Navigate
 cd JanVoice-AI
 Install Frontend
@@ -278,9 +264,12 @@ This project is developed for educational and hackathon purposes.
 
 👨‍💻 Team
 
-Team Name: JanVoice
+Team Name: JanVoice 
+
 Members
+
 S. Rakshitha
+
 S. Surya Prakash
 
 🙏 Acknowledgements
