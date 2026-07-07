@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300 font-sans antialiased overflow-x-hidden;
+  }
+  
+  body.dark {
+    @apply bg-navy-950 text-slate-100;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full transition-colors duration-200;
+  }
+  
+  .dark ::-webkit-scrollbar-thumb {
+    @apply bg-navy-700;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-slate-400;
+  }
+  
+  .dark ::-webkit-scrollbar-thumb:hover {
+    @apply bg-navy-600;
+  }
+}
+
+@layer components {
+  /* Glassmorphism Styles */
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-md border border-white/40 shadow-glass-light transition-all duration-300;
+  }
+  
+  .dark .glass-panel {
+    @apply bg-navy-900/60 backdrop-blur-md border border-navy-800/40 shadow-glass-dark;
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-sm border border-white/50 shadow-sm hover:shadow-md hover:border-white transition-all duration-300 rounded-2xl;
+  }
+  
+  .dark .glass-card {
+    @apply bg-navy-900/45 backdrop-blur-sm border border-navy-800/60 shadow-sm hover:shadow-lg hover:border-navy-700/80 transition-all duration-300 rounded-2xl;
+  }
+
+  /* Form Elements */
+  .form-input {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-200 bg-white/50 focus:border-google-blue focus:ring-2 focus:ring-google-blue/20 outline-none transition-all duration-200 text-sm;
+  }
+  
+  .dark .form-input {
+    @apply border-navy-800 bg-navy-900/30 focus:border-google-blue-dark focus:ring-google-blue-dark/20 text-slate-100;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply px-5 py-2.5 bg-google-blue hover:bg-google-blue-hover text-white font-medium rounded-xl shadow-sm hover:shadow-md transition-all duration-200 flex items-center justify-center gap-2 text-sm;
+  }
+  
+  .btn-secondary {
+    @apply px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium rounded-xl transition-all duration-200 flex items-center justify-center gap-2 text-sm;
+  }
+  
+  .dark .btn-secondary {
+    @apply bg-navy-800 hover:bg-navy-700 text-slate-200;
+  }
+
+  .btn-success {
+    @apply px-5 py-2.5 bg-google-green hover:bg-google-green-hover text-white font-medium rounded-xl shadow-sm transition-all duration-200 flex items-center justify-center gap-2 text-sm;
+  }
+}
+
+/* Custom Voice waveform styles */
+.waveform-bar {
+  display: inline-block;
+  width: 4px;
+  height: 24px;
+  margin: 0 2px;
+  border-radius: 2px;
+  background-color: #1a73e8;
+  transform-origin: bottom;
+}
+
+.dark .waveform-bar {
+  background-color: #8ab4f8;
+}
+
+/* Custom Vector Map styles */
+.map-district {
+  transition: fill 0.3s ease, stroke 0.3s ease, filter 0.3s ease;
+}
+
+.map-district:hover {
+  filter: drop-shadow(0 0 8px rgba(26, 115, 232, 0.4));
+  cursor: pointer;
+}
